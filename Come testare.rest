@@ -11,8 +11,21 @@ Questa pagina serve per spiegare come si lancia una versione di libreant, e quin
 Prerequisiti generici
 ---------------------------
 
-1. ricordati di leggere il readme!
-2. se sei su debian, installa `python-dev`
+ricordati di leggere il readme!
+
+Debian
+~~~~~~~~
+
+    sudo apt-get install python-dev git-extras elasticsearch python-virtualenv virtualenvwrapper
+    sudo service start elasticsearch
+
+ArchLinux
+~~~~~~~~~~~~~
+
+I git-extras non e' che sono importantissimi, pero' poi nell'howto li uso. La versione su aur non e' aggiornatissima, invece quella nei `repo di boyska <https://wiki.archlinux.org/index.php/unofficial_user_repositories#boyska64>`_ lo e'. Se non vi va di aggiungere i repo di boyska, trovate il modo di sbrigarvela da soli (hint: `QUI IL PKGBUILD NUOVO <https://gist.github.com/Mic92/55d038f12fdc80e8747d>`_).
+
+    pacaur -S git-extras elasticsearch python2-virtualenv python-virtualenvwrapper
+    sudo systemctl start elasticsearch
 
 
 Scaricare
@@ -23,13 +36,17 @@ Ok, devi scaricare il codice. Ovviamente cosa scaricare dipende da cosa devi tes
 Repository principale (insomnia-lab)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-
+    cd /tmp
     git clone https://github.com/insomnia-lab/libreant
+    cd libreant
 
 Pull request
 ~~~~~~~~~~~~~~
 
 se vuoi testare una pull request, fai cosi':
 
-`TODO`
 
+    cd /tmp
+    git clone https://github.com/insomnia-lab/libreant
+    cd libreant
+    git pr 9
