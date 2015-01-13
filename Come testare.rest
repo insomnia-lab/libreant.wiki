@@ -69,7 +69,7 @@ Testare
 ---------
 
 Prima di tutto, ricordati che devi aver avviato ``elasticsearch`` come spiegato nei `Prerequisiti`_.
-Tipicamente devi lanciare il webserver e fare delle prove li'. In questo caso fai cosi':
+Tipicamente devi lanciare il webserver e fare delle prove li'. In questo caso (assicurandoti di essere "dentro" il virtualenv) fai cosi':
 
 ::
 
