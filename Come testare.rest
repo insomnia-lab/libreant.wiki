@@ -48,7 +48,7 @@ Repository principale (insomnia-lab)
 Pull request
 ~~~~~~~~~~~~~~
 
-se vuoi testare una pull request, fai cosi':
+se vuoi testare, per esempio, la pull request 9, fai cosi':
 
 ::
 
@@ -56,3 +56,23 @@ se vuoi testare una pull request, fai cosi':
     git clone https://github.com/insomnia-lab/libreant
     cd libreant
     git pr 9
+
+Se ``git pr`` non ti funziona, e' perche' non hai installato `git-extras`, o perche' non e' abbastanza nuovo (tipo la 1.9 non va bene). Quando c'ho tempo metto le istruzioni per accroccare in fretta.
+
+Installare
+-----------
+
+1. crea un virtualenv tutto pulitino
+2. installa!
+
+Testare
+---------
+
+Prima di tutto, ricordati che devi aver avviato ``elasticsearch`` come spiegato nei `Prerequisiti`_.
+Tipicamente devi lanciare il webserver e fare delle prove li'. In questo caso fai cosi':
+
+::
+
+    webant
+
+e dopo un po' il webserver dovrebbe apparirti come http://localhost:5000/
