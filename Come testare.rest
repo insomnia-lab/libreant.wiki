@@ -8,7 +8,7 @@ Questa pagina serve per spiegare come si lancia una versione di libreant, e quin
 2. installare
 3. testare
 
-Prerequisiti generici
+Prerequisiti
 ---------------------------
 
 ricordati di leggere il readme!
