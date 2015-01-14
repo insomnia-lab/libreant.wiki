@@ -1,0 +1,7 @@
+Welcome to the libreant wiki!
+
+A che serve
+=============
+
+Questo wiki serve agli sviluppatori come posto per mettere guide varie, dritte, cose cosi'.
+Questo *NON* e' il posto dove documentare il codice.
