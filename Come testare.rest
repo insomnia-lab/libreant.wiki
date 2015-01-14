@@ -20,7 +20,9 @@ Debian
     sudo apt-get install python-dev git-extras elasticsearch python-virtualenv virtualenvwrapper
     sudo service start elasticsearch
 
-Inoltre dovete creare il file `/usr/bin/git-pr` che e' una robettina tanto utile. Fatelo con `sudo gedit /usr/bin/git-pr` o come preferite::
+Inoltre dovete creare il file ``/usr/bin/git-pr`` che e' una robettina tanto utile. Fatelo con ``sudo gedit /usr/bin/git-pr`` o come preferite
+
+.. code:: bash
 
   #!/bin/sh
   #
@@ -86,8 +88,6 @@ se vuoi testare, per esempio, la pull request 9, fai cosi':
     git clone https://github.com/insomnia-lab/libreant
     cd libreant
     git pr 9
-
-Se ``git pr`` non ti funziona, e' perche' non hai installato `git-extras`, o perche' non e' abbastanza nuovo (tipo la 1.9 non va bene). Quando c'ho tempo metto le istruzioni per accroccare in fretta.
 
 Installare
 -----------
