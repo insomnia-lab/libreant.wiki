@@ -11,7 +11,7 @@ Questa pagina serve per spiegare come si lancia una versione di libreant, e quin
 Prerequisiti
 ---------------------------
 
-ricordati di leggere il readme!
+ricordati di leggere il `readme <https://github.com/insomnia-lab/libreant/blob/master/README.mdwn>`_!
 
 Debian
 ~~~~~~~~
