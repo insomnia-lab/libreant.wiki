@@ -80,14 +80,16 @@ Repository principale (insomnia-lab)
 Pull request
 ~~~~~~~~~~~~~~
 
-se vuoi testare, per esempio, la pull request 9, fai cosi':
+se vuoi testare, per esempio, la pull request 22 ( https://github.com/insomnia-lab/libreant/pull/22 )
+.. image:: https://i.imgur.com/VIExES6.png
+La parte col cerchio rosso vuol dire che dobbiamo clonare dal repo `ael-code` nella branch `add_book_rev`.
 
-::
+
+.. code:: bash
 
     cd /tmp
-    git clone https://github.com/insomnia-lab/libreant
-    cd libreant
-    git pr 9
+    git clone https://github.com/ael-code/libreant -b add_book_rev pr-22
+    cd pr-22
 
 Installare
 -----------
