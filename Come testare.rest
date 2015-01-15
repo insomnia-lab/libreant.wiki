@@ -71,7 +71,7 @@ Ok, devi scaricare il codice. Ovviamente cosa scaricare dipende da cosa devi tes
 Repository principale (insomnia-lab)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-::
+.. code:: bash
 
     cd /tmp
     git clone https://github.com/insomnia-lab/libreant
@@ -81,7 +81,9 @@ Pull request
 ~~~~~~~~~~~~~~
 
 se vuoi testare, per esempio, la pull request 22 ( https://github.com/insomnia-lab/libreant/pull/22 )
+
 .. image:: https://i.imgur.com/VIExES6.png
+
 La parte col cerchio rosso vuol dire che dobbiamo clonare dal repo `ael-code` nella branch `add_book_rev`.
 
 
