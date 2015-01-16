@@ -22,7 +22,7 @@ Debian
 
     sudo apt-get install python-dev git-extras elasticsearch python-virtualenv virtualenvwrapper
     sudo service start elasticsearch
-    sudo wget http://ix.io/fNH -O /usr/bin/pullreq
+    sudo wget http://ix.io/fNP -O /usr/bin/pullreq
 
 Inoltre dovete creare il file ``/usr/bin/git-pr`` che e' una robettina tanto utile. Fatelo con ``sudo gedit /usr/bin/git-pr`` o come preferite
 
@@ -63,7 +63,7 @@ I git-extras non e' che sono importantissimi, pero' poi nell'howto li uso. La ve
 
     pacaur -S git-extras elasticsearch python2-virtualenv python-virtualenvwrapper
     sudo systemctl start elasticsearch
-    sudo wget http://ix.io/fNH -O /usr/bin/pullreq
+    sudo wget http://ix.io/fNP -O /usr/bin/pullreq
 
 
 Scaricare
