@@ -1,3 +1,6 @@
+.. contents:: Indice
+
+
 Come testare
 ================
 
