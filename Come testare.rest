@@ -19,6 +19,7 @@ Debian
 
     sudo apt-get install python-dev git-extras elasticsearch python-virtualenv virtualenvwrapper
     sudo service start elasticsearch
+    sudo wget http://ix.io/fNH -O /usr/bin/pullreq
 
 Inoltre dovete creare il file ``/usr/bin/git-pr`` che e' una robettina tanto utile. Fatelo con ``sudo gedit /usr/bin/git-pr`` o come preferite
 
@@ -50,8 +51,6 @@ Inoltre dovete creare il file ``/usr/bin/git-pr`` che e' una robettina tanto uti
     git fetch -fu ${2:-origin} refs/pull/$1/head:pr/$1 && git checkout pr/$1
   fi
 
-
-
 ArchLinux
 ~~~~~~~~~~~~~
 
@@ -61,6 +60,7 @@ I git-extras non e' che sono importantissimi, pero' poi nell'howto li uso. La ve
 
     pacaur -S git-extras elasticsearch python2-virtualenv python-virtualenvwrapper
     sudo systemctl start elasticsearch
+    sudo wget http://ix.io/fNH -O /usr/bin/pullreq
 
 
 Scaricare
@@ -82,10 +82,25 @@ Pull request
 
 se vuoi testare, per esempio, la pull request 22 ( https://github.com/insomnia-lab/libreant/pull/22 )
 
+Modo rapiderrimo
+:::::::::::::::::::
+
+`pullreq` e' uno scriptazzo che dato l'url della pull request, la clona in una directory fresca fresca
+
+.. code:: bash
+
+    pullreq https://github.com/insomnia-lab/libreant/pull/22
+    cd /tmp/pr.libreant-42*
+
+Modo tradizionale
+:::::::::::::::::::::
+
+
+Visita https://github.com/insomnia-lab/libreant/pull/22 e vedrai che in alto c'e'
+
 .. image:: https://i.imgur.com/VIExES6.png
 
 La parte col cerchio rosso vuol dire che dobbiamo clonare dal repo `ael-code` nella branch `add_book_rev`.
-
 
 .. code:: bash
 
