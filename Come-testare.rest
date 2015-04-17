@@ -117,6 +117,12 @@ Installare
 1. crea un virtualenv tutto pulitino
 2. installa!
 
+.. code:: bash
+
+    virtualenv -p /usr/bin/python2 venv
+    source venv/bin/activate
+    python setup.py install
+
 Testare
 ---------
 
